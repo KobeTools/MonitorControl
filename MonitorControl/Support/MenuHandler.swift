@@ -274,7 +274,7 @@ class MenuHandler: NSMenu, NSMenuDelegate {
       quitIcon.action = #selector(app.quitClicked)
 
       menuItemView.addSubview(settingsIcon)
-      menuItemView.addSubview(updateIcon)
+      // fork: no "Check for updates" icon (Sparkle is never started)
       menuItemView.addSubview(quitIcon)
       let item = NSMenuItem()
       item.view = menuItemView
@@ -284,9 +284,7 @@ class MenuHandler: NSMenu, NSMenuDelegate {
         self.insertItem(NSMenuItem.separator(), at: self.items.count)
       }
       self.insertItem(withTitle: NSLocalizedString("Settings…", comment: "Shown in menu"), action: #selector(app.prefsClicked), keyEquivalent: ",", at: self.items.count)
-      let updateItem = NSMenuItem(title: NSLocalizedString("Check for updates…", comment: "Shown in menu"), action: #selector(app.updaterController.checkForUpdates(_:)), keyEquivalent: "")
-      updateItem.target = app.updaterController
-      self.insertItem(updateItem, at: self.items.count)
+      // fork: "Check for updates…" menu item removed (Sparkle is never started)
       self.insertItem(withTitle: NSLocalizedString("Quit", comment: "Shown in menu"), action: #selector(app.quitClicked), keyEquivalent: "q", at: self.items.count)
     }
   }

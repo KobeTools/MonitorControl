@@ -26,7 +26,7 @@ class AboutPrefsViewController: NSViewController, SettingsPane {
   }
 
   @IBAction func checkForUpdates(sender: NSButton) {
-    app.updaterController.checkForUpdates(sender)
+    _ = sender // fork: update checks removed (Sparkle is never started)
   }
 
   @IBAction func openDonate(_: NSButton) {

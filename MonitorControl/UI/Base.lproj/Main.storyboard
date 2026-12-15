@@ -259,7 +259,7 @@
                                     </gridCell>
                                     <gridCell row="cw7-5z-NlQ" column="eHC-Ur-UsS" id="URY-80-0aw"/>
                                     <gridCell row="cw7-5z-NlQ" column="64O-72-10l" id="GTd-f0-dsS">
-                                        <button key="contentView" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="79h-9d-Iwx">
+                                        <button key="contentView" hidden="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="79h-9d-Iwx">
                                             <rect key="frame" x="218" y="33" width="472" height="18"/>
                                             <buttonCell key="cell" type="check" title="Automatically check for updates" bezelStyle="regularSquare" imagePosition="left" inset="2" id="Faf-9L-TXx">
                                                 <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -2008,7 +2008,7 @@
                                 <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
                                 <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="axesIndependently" image="NSApplicationIcon" id="2rQ-WJ-rCY"/>
                             </imageView>
-                            <button verticalHuggingPriority="750" id="PEt-Ef-kWK">
+                            <button hidden="YES" verticalHuggingPriority="750" id="PEt-Ef-kWK">
                                 <rect key="frame" x="476" y="202" width="200" height="32"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
                                 <buttonCell key="cell" type="push" title="Check for updates" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="jVH-oc-rUi">
